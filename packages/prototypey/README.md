@@ -29,7 +29,7 @@ Prototypey provides both a TypeScript library for authoring lexicons and a CLI f
 **what you'll write:**
 
 ```ts
-const lex = lx.lexicon("app.bsky.actor.profile", {
+export const lex = lx.lexicon("app.bsky.actor.profile", {
   main: lx.record({
     key: "self",
     record: lx.object({
